@@ -21,6 +21,9 @@ Contenidos sobre la detección de contenidos generados por inteligencia artifici
 ### ❓ PreguntasGIFT.html
 Archivo con preguntas en formato GIFT, utilizado habitualmente para importar cuestionarios en plataformas educativas como Moodle.
 
+### ❓ PreguntasXML.html
+Archivo con preguntas en formato XML, utilizado habitualmente para importar cuestionarios en plataformas educativas como Moodle.
+
 #### 📈 kmeans_clusters.html
 Visualización interactiva del algoritmo **K-Means** para aprendizaje no supervisado.  
 Permite:
@@ -56,6 +59,8 @@ https://dgonzalezarroyo.github.io/varios/circuit_problems.html
 https://dgonzalezarroyo.github.io/varios/deteccion_ia.html
 
 https://dgonzalezarroyo.github.io/varios/PreguntasGIFT.html
+
+https://dgonzalezarroyo.github.io/varios/PreguntasXML.html
 
 https://dgonzalezarroyo.github.io/varios/calificaciones.html
 
