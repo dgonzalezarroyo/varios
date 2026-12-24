@@ -18,12 +18,6 @@ Conjunto de problemas o ejercicios relacionados con circuitos eléctricos.
 ### 🤖 deteccion_ia.html
 Contenidos sobre la detección de contenidos generados por inteligencia artificial.
 
-### ❓ PreguntasGIFT.html
-Archivo con preguntas en formato GIFT, utilizado habitualmente para importar cuestionarios en plataformas educativas como Moodle.
-
-### ❓ PreguntasXML.html
-Archivo con preguntas en formato XML, utilizado habitualmente para importar cuestionarios en plataformas educativas como Moodle.
-
 #### 📈 kmeans_clusters.html
 Visualización interactiva del algoritmo **K-Means** para aprendizaje no supervisado.  
 Permite:
@@ -57,10 +51,6 @@ https://dgonzalezarroyo.github.io/varios/calculadora_cientifica.html
 https://dgonzalezarroyo.github.io/varios/circuit_problems.html 
 
 https://dgonzalezarroyo.github.io/varios/deteccion_ia.html
-
-https://dgonzalezarroyo.github.io/varios/PreguntasGIFT.html
-
-https://dgonzalezarroyo.github.io/varios/PreguntasXML.html
 
 https://dgonzalezarroyo.github.io/varios/calificaciones.html
 
